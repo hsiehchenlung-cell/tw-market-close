@@ -1,87 +1,87 @@
 {
-  "date": "1151126",
+  "date": "1151127",
   "gainers": [
     {
-      "code": "2472",
-      "name": "立隆電",
-      "close": 137.5,
-      "change": 12.5,
+      "code": "2460",
+      "name": "建通",
+      "close": 25.3,
+      "change": 2.3,
       "changePct": 10.0,
-      "volume": 1756287
+      "volume": 634755
     },
     {
-      "code": "6213",
-      "name": "聯茂",
-      "close": 429.0,
-      "change": 39.0,
-      "changePct": 10.0,
-      "volume": 19833263
+      "code": "3138",
+      "name": "耀登",
+      "close": 79.3,
+      "change": 7.2,
+      "changePct": 9.9861,
+      "volume": 1265784
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "close": 7155.0,
-      "change": 650.0,
-      "changePct": 9.9923,
-      "volume": 559306
-    },
-    {
-      "code": "1560",
-      "name": "中砂",
-      "close": 639.0,
-      "change": 58.0,
-      "changePct": 9.9828,
-      "volume": 2586546
+      "code": "2413",
+      "name": "環科",
+      "close": 54.0,
+      "change": 4.9,
+      "changePct": 9.9796,
+      "volume": 20418299
     },
     {
       "code": "2923",
       "name": "鼎固-KY",
-      "close": 28.1,
-      "change": 2.55,
-      "changePct": 9.9804,
-      "volume": 241252
+      "close": 30.9,
+      "change": 2.8,
+      "changePct": 9.9644,
+      "volume": 222333
+    },
+    {
+      "code": "3011",
+      "name": "今皓",
+      "close": 8.5,
+      "change": 0.77,
+      "changePct": 9.9612,
+      "volume": 522183
     }
   ],
   "losers": [
     {
-      "code": "3593",
-      "name": "力銘",
-      "close": 4.59,
-      "change": -0.51,
+      "code": "1538",
+      "name": "正峰",
+      "close": 6.39,
+      "change": -0.71,
       "changePct": -10.0,
-      "volume": 54091
+      "volume": 14342
+    },
+    {
+      "code": "6949",
+      "name": "沛爾*-創",
+      "close": 32.4,
+      "change": -3.6,
+      "changePct": -10.0,
+      "volume": 12203707
     },
     {
       "code": "7827",
       "name": "漢康-KY創",
-      "close": 74.7,
-      "change": -8.2,
-      "changePct": -9.8914,
-      "volume": 704521
+      "close": 67.3,
+      "change": -7.4,
+      "changePct": -9.9063,
+      "volume": 654842
     },
     {
       "code": "2314",
       "name": "台揚",
-      "close": 2.12,
-      "change": -0.23,
-      "changePct": -9.7872,
-      "volume": 186157
+      "close": 1.91,
+      "change": -0.21,
+      "changePct": -9.9057,
+      "volume": 2764856
     },
     {
-      "code": "9110",
-      "name": "越南控-DR",
-      "close": 2.45,
-      "change": -0.15,
-      "changePct": -5.7692,
-      "volume": 84208
-    },
-    {
-      "code": "2466",
-      "name": "冠西電",
-      "close": 329.0,
-      "change": -16.0,
-      "changePct": -4.6377,
-      "volume": 7691747
+      "code": "7610",
+      "name": "聯友金屬-創",
+      "close": 775.0,
+      "change": -85.0,
+      "changePct": -9.8837,
+      "volume": 916379
     }
   ]
 }
