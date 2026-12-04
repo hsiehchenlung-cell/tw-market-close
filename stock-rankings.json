@@ -1,87 +1,87 @@
 {
-  "date": "1151202",
+  "date": "1151203",
   "gainers": [
     {
-      "code": "3518",
-      "name": "柏騰",
-      "close": 35.3,
-      "change": 3.2,
-      "changePct": 9.9688,
-      "volume": 5515015
+      "code": "1623",
+      "name": "大東電",
+      "close": 165.0,
+      "change": 15.0,
+      "changePct": 10.0,
+      "volume": 198187
+    },
+    {
+      "code": "7740",
+      "name": "熙特爾-創",
+      "close": 69.3,
+      "change": 6.3,
+      "changePct": 10.0,
+      "volume": 205985
+    },
+    {
+      "code": "8021",
+      "name": "尖點",
+      "close": 324.5,
+      "change": 29.5,
+      "changePct": 10.0,
+      "volume": 6401519
     },
     {
       "code": "8466",
       "name": "美吉吉-KY",
-      "close": 16.0,
-      "change": 1.45,
-      "changePct": 9.9656,
-      "volume": 25588
+      "close": 17.6,
+      "change": 1.6,
+      "changePct": 10.0,
+      "volume": 84749
     },
     {
-      "code": "6282",
-      "name": "康舒",
-      "close": 38.1,
-      "change": 3.45,
-      "changePct": 9.9567,
-      "volume": 4782374
-    },
-    {
-      "code": "2367",
-      "name": "燿華",
-      "close": 45.35,
-      "change": 4.1,
-      "changePct": 9.9394,
-      "volume": 53922370
-    },
-    {
-      "code": "4526",
-      "name": "東台",
-      "close": 42.65,
-      "change": 3.85,
-      "changePct": 9.9227,
-      "volume": 28415631
+      "code": "4927",
+      "name": "泰鼎-KY",
+      "close": 49.0,
+      "change": 4.45,
+      "changePct": 9.9888,
+      "volume": 10399340
     }
   ],
   "losers": [
     {
-      "code": "2239",
-      "name": "英利-KY",
-      "close": 13.6,
-      "change": -1.45,
-      "changePct": -9.6346,
-      "volume": 547442
+      "code": "6908",
+      "name": "宏碁遊戲-創",
+      "close": 30.15,
+      "change": -3.3,
+      "changePct": -9.8655,
+      "volume": 429403
     },
     {
-      "code": "7822",
-      "name": "倍利科",
-      "close": 540.0,
-      "change": -56.0,
-      "changePct": -9.396,
-      "volume": 674215
+      "code": "2424",
+      "name": "隴華",
+      "close": 11.0,
+      "change": -0.65,
+      "changePct": -5.5794,
+      "volume": 24000
     },
     {
-      "code": "2059",
-      "name": "川湖",
-      "close": 7165.0,
-      "change": -680.0,
-      "changePct": -8.6679,
-      "volume": 845979
+      "code": "1590",
+      "name": "亞德客-KY",
+      "close": 970.0,
+      "change": -40.0,
+      "changePct": -3.9604,
+      "volume": 1443968
     },
     {
-      "code": "6515",
-      "name": "穎崴",
-      "close": 3645.0,
-      "change": -330.0,
-      "changePct": -8.3019,
-      "volume": 1163013
+      "code": "9110",
+      "name": "越南控-DR",
+      "close": 2.18,
+      "change": -0.08,
+      "changePct": -3.5398,
+      "volume": 55000
     },
     {
-      "code": "4764",
-      "name": "雙鍵",
-      "close": 94.0,
-      "change": -8.5,
-      "changePct": -8.2927,
-      "volume": 1349641
+      "code": "6282",
+      "name": "康舒",
+      "close": 36.9,
+      "change": -1.2,
+      "changePct": -3.1496,
+      "volume": 36540543
     }
   ]
 }
