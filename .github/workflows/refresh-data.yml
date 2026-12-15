@@ -169,7 +169,7 @@ jobs:
                   continue
           if len(etf_items) == len(etf_names):
               etf_payload = {"date": market_date, "items": sorted(etf_items, key=lambda x: x["code"])}
-              Path("etf-data.json").write_text(json.dumps(etf_payload, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+              Path("etf-data.json").write_text(json.dumps(etf_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
               print(f"Prepared ETF quotes for {market_date}: " + ", ".join(x["code"] for x in etf_payload["items"]))
           else:
               print(f"ETF quote refresh incomplete ({len(etf_items)}/{len(etf_names)}); keeping existing ETF data.")
