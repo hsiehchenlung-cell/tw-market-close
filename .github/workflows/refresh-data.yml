@@ -1,4 +1,5 @@
 name: Refresh TWSE data
+# Manual refresh requested 2026-12-15.
 on:
   push:
     branches: [main]
