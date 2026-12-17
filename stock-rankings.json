@@ -1,87 +1,87 @@
 {
-  "date": "1151215",
+  "date": "1151216",
   "gainers": [
     {
-      "code": "8045",
-      "name": "達運光電",
-      "close": 44.0,
-      "change": 4.0,
+      "code": "2465",
+      "name": "麗臺",
+      "close": 93.5,
+      "change": 8.5,
       "changePct": 10.0,
-      "volume": 711491
+      "volume": 6196716
     },
     {
-      "code": "2374",
-      "name": "佳能",
-      "close": 54.7,
-      "change": 4.95,
-      "changePct": 9.9497,
-      "volume": 17163216
+      "code": "6215",
+      "name": "和椿",
+      "close": 74.8,
+      "change": 6.8,
+      "changePct": 10.0,
+      "volume": 1660567
     },
     {
-      "code": "6614",
-      "name": "資拓宏宇",
-      "close": 67.5,
-      "change": 6.1,
-      "changePct": 9.9349,
-      "volume": 17536762
+      "code": "3443",
+      "name": "創意",
+      "close": 6605.0,
+      "change": 600.0,
+      "changePct": 9.9917,
+      "volume": 3657867
     },
     {
-      "code": "2429",
-      "name": "銘旺科",
-      "close": 24.35,
-      "change": 2.2,
-      "changePct": 9.9323,
-      "volume": 349121
+      "code": "7786",
+      "name": "東方風能",
+      "close": 90.3,
+      "change": 8.2,
+      "changePct": 9.9878,
+      "volume": 262177
     },
     {
-      "code": "2471",
-      "name": "資通",
-      "close": 91.9,
-      "change": 8.3,
-      "changePct": 9.9282,
-      "volume": 27873070
+      "code": "8926",
+      "name": "台汽電",
+      "close": 51.9,
+      "change": 4.7,
+      "changePct": 9.9576,
+      "volume": 14242221
     }
   ],
   "losers": [
     {
-      "code": "2485",
-      "name": "兆赫",
-      "close": 29.2,
-      "change": -3.2,
-      "changePct": -9.8765,
-      "volume": 7826525
+      "code": "1538",
+      "name": "正峰",
+      "close": 6.3,
+      "change": -0.6,
+      "changePct": -8.6957,
+      "volume": 43519
     },
     {
-      "code": "6890",
-      "name": "來億-KY",
-      "close": 109.5,
-      "change": -12.0,
-      "changePct": -9.8765,
-      "volume": 2104647
+      "code": "2712",
+      "name": "遠雄來",
+      "close": 11.95,
+      "change": -0.95,
+      "changePct": -7.3643,
+      "volume": 12085
     },
     {
-      "code": "9928",
-      "name": "中視",
-      "close": 10.95,
-      "change": -1.2,
-      "changePct": -9.8765,
-      "volume": 132258
+      "code": "7823",
+      "name": "奧義賽博-KY創",
+      "close": 90.2,
+      "change": -5.9,
+      "changePct": -6.1394,
+      "volume": 1927493
     },
     {
-      "code": "911868",
-      "name": "同方友友-DR",
-      "close": 0.95,
-      "change": -0.1,
-      "changePct": -9.5238,
-      "volume": 990713
+      "code": "7827",
+      "name": "漢康-KY創",
+      "close": 80.1,
+      "change": -4.8,
+      "changePct": -5.6537,
+      "volume": 462248
     },
     {
-      "code": "2313",
-      "name": "華通",
-      "close": 167.0,
-      "change": -16.5,
-      "changePct": -8.9918,
-      "volume": 44925857
+      "code": "2615",
+      "name": "萬海",
+      "close": 93.0,
+      "change": -4.9,
+      "changePct": -5.0051,
+      "volume": 18976653
     }
   ]
 }
