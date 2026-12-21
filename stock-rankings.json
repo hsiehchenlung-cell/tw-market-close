@@ -1,87 +1,87 @@
 {
-  "date": "1151217",
+  "date": "1151218",
   "gainers": [
     {
-      "code": "2365",
-      "name": "昆盈",
-      "close": 23.1,
-      "change": 2.1,
+      "code": "4526",
+      "name": "東台",
+      "close": 40.15,
+      "change": 3.65,
       "changePct": 10.0,
-      "volume": 2571604
+      "volume": 4269933
     },
     {
-      "code": "3026",
-      "name": "禾伸堂",
-      "close": 368.5,
-      "change": 33.5,
+      "code": "4566",
+      "name": "時碩工業",
+      "close": 75.9,
+      "change": 6.9,
       "changePct": 10.0,
-      "volume": 11296777
+      "volume": 4858443
     },
     {
-      "code": "6166",
-      "name": "凌華",
-      "close": 115.5,
-      "change": 10.5,
+      "code": "9906",
+      "name": "欣巴巴",
+      "close": 29.7,
+      "change": 2.7,
       "changePct": 10.0,
-      "volume": 4077959
+      "volume": 794639
     },
     {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "close": 46.2,
-      "change": 4.2,
-      "changePct": 10.0,
-      "volume": 10068884
+      "code": "6794",
+      "name": "向榮生技",
+      "close": 79.3,
+      "change": 7.2,
+      "changePct": 9.9861,
+      "volume": 336494
     },
     {
-      "code": "7710",
-      "name": "東擎科技",
-      "close": 121.0,
-      "change": 11.0,
-      "changePct": 10.0,
-      "volume": 1074714
+      "code": "4562",
+      "name": "穎漢",
+      "close": 30.3,
+      "change": 2.75,
+      "changePct": 9.9819,
+      "volume": 1464814
     }
   ],
   "losers": [
     {
-      "code": "911868",
-      "name": "同方友友-DR",
-      "close": 0.91,
-      "change": -0.1,
-      "changePct": -9.901,
-      "volume": 841000
+      "code": "3040",
+      "name": "遠見",
+      "close": 15.75,
+      "change": -1.75,
+      "changePct": -10.0,
+      "volume": 3602006
     },
     {
-      "code": "3018",
-      "name": "隆銘綠能",
-      "close": 6.79,
-      "change": -0.71,
-      "changePct": -9.4667,
-      "volume": 45963
+      "code": "2344",
+      "name": "華邦電",
+      "close": 101.5,
+      "change": -11.0,
+      "changePct": -9.7778,
+      "volume": 123077159
     },
     {
-      "code": "5906",
-      "name": "台南-KY",
-      "close": 33.7,
-      "change": -2.85,
-      "changePct": -7.7975,
-      "volume": 5000
+      "code": "7835",
+      "name": "永悅健康-創",
+      "close": 9.9,
+      "change": -1.0,
+      "changePct": -9.1743,
+      "volume": 240601
     },
     {
-      "code": "8466",
-      "name": "美吉吉-KY",
-      "close": 17.8,
-      "change": -0.8,
-      "changePct": -4.3011,
-      "volume": 85773
+      "code": "2408",
+      "name": "南亞科",
+      "close": 289.0,
+      "change": -28.5,
+      "changePct": -8.9764,
+      "volume": 79985044
     },
     {
-      "code": "8482",
-      "name": "商億-KY",
-      "close": 44.05,
-      "change": -1.95,
-      "changePct": -4.2391,
-      "volume": 11055
+      "code": "6213",
+      "name": "聯茂",
+      "close": 471.0,
+      "change": -46.0,
+      "changePct": -8.8975,
+      "volume": 39517640
     }
   ]
 }
