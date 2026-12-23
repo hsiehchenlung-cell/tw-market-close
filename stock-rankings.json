@@ -1,87 +1,87 @@
 {
-  "date": "1151221",
+  "date": "1151222",
   "gainers": [
-    {
-      "code": "7843",
-      "name": "英柏得",
-      "close": 44.3,
-      "change": 5.2,
-      "changePct": 13.2992,
-      "volume": 759315
-    },
-    {
-      "code": "3005",
-      "name": "神基",
-      "close": 121.0,
-      "change": 11.0,
-      "changePct": 10.0,
-      "volume": 8899475
-    },
-    {
-      "code": "6183",
-      "name": "關貿",
-      "close": 115.5,
-      "change": 10.5,
-      "changePct": 10.0,
-      "volume": 1658351
-    },
     {
       "code": "7823",
       "name": "奧義賽博-KY創",
-      "close": 110.0,
-      "change": 10.0,
+      "close": 121.0,
+      "change": 11.0,
       "changePct": 10.0,
-      "volume": 241797
+      "volume": 99346
     },
     {
-      "code": "8488",
-      "name": "吉源-KY",
-      "close": 7.92,
-      "change": 0.72,
-      "changePct": 10.0,
-      "volume": 43475
+      "code": "6526",
+      "name": "達發",
+      "close": 925.0,
+      "change": 84.0,
+      "changePct": 9.9881,
+      "volume": 8445057
+    },
+    {
+      "code": "4968",
+      "name": "立積",
+      "close": 89.2,
+      "change": 8.1,
+      "changePct": 9.9877,
+      "volume": 2719163
+    },
+    {
+      "code": "2374",
+      "name": "佳能",
+      "close": 64.0,
+      "change": 5.8,
+      "changePct": 9.9656,
+      "volume": 23445252
+    },
+    {
+      "code": "2379",
+      "name": "瑞昱",
+      "close": 850.0,
+      "change": 77.0,
+      "changePct": 9.9612,
+      "volume": 20848042
     }
   ],
   "losers": [
     {
-      "code": "6949",
-      "name": "沛爾*-創",
-      "close": 42.5,
-      "change": -4.65,
-      "changePct": -9.8621,
-      "volume": 7107670
+      "code": "3037",
+      "name": "欣興",
+      "close": 586.0,
+      "change": -65.0,
+      "changePct": -9.9846,
+      "volume": 35725523
     },
     {
-      "code": "8101",
-      "name": "華冠",
-      "close": 9.29,
-      "change": -1.01,
-      "changePct": -9.8058,
-      "volume": 3572
+      "code": "7835",
+      "name": "永悅健康-創",
+      "close": 8.91,
+      "change": -0.98,
+      "changePct": -9.909,
+      "volume": 138232
     },
     {
-      "code": "6108",
-      "name": "競國",
-      "close": 43.5,
-      "change": -4.55,
-      "changePct": -9.4693,
-      "volume": 8153540
+      "code": "2466",
+      "name": "冠西電",
+      "close": 373.0,
+      "change": -41.0,
+      "changePct": -9.9034,
+      "volume": 2114511
     },
     {
-      "code": "4169",
-      "name": "泰宗",
-      "close": 105.5,
-      "change": -10.5,
-      "changePct": -9.0517,
-      "volume": 225750
+      "code": "2345",
+      "name": "智邦",
+      "close": 1660.0,
+      "change": -180.0,
+      "changePct": -9.7826,
+      "volume": 6296697
     },
     {
-      "code": "4526",
-      "name": "東台",
-      "close": 36.65,
-      "change": -3.5,
-      "changePct": -8.7173,
-      "volume": 22455367
+      "code": "8996",
+      "name": "高力",
+      "close": 1260.0,
+      "change": -135.0,
+      "changePct": -9.6774,
+      "volume": 2904057
     }
   ]
 }
