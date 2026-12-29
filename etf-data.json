@@ -1,26 +1,26 @@
 {
-  "date": "1151224",
+  "date": "1151228",
   "items": [
     {
       "code": "0050",
       "name": "元大台灣50",
-      "close": 89.25,
-      "change": 2.2,
-      "changePct": 2.5273
+      "close": 88.85,
+      "change": -0.4,
+      "changePct": -0.4482
     },
     {
       "code": "0056",
       "name": "元大高股息",
-      "close": 44.76,
-      "change": 0.44,
-      "changePct": 0.9928
+      "close": 44.66,
+      "change": -0.1,
+      "changePct": -0.2234
     },
     {
       "code": "00878",
       "name": "國泰永續高股息",
-      "close": 27.71,
-      "change": 0.26,
-      "changePct": 0.9472
+      "close": 27.62,
+      "change": -0.09,
+      "changePct": -0.3248
     }
   ]
 }
