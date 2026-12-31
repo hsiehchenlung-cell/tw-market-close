@@ -4,23 +4,23 @@
     {
       "code": "0050",
       "name": "元大台灣50",
-      "close": 91.5,
-      "change": 0.7,
-      "changePct": 0.7709
+      "close": 90.9,
+      "change": -0.6,
+      "changePct": -0.6557
     },
     {
       "code": "0056",
       "name": "元大高股息",
-      "close": 45.76,
-      "change": 0.14,
-      "changePct": 0.3069
+      "close": 45.46,
+      "change": -0.3,
+      "changePct": -0.6556
     },
     {
       "code": "00878",
       "name": "國泰永續高股息",
-      "close": 28.42,
-      "change": 0.15,
-      "changePct": 0.5306
+      "close": 28.35,
+      "change": -0.07,
+      "changePct": -0.2463
     }
   ]
 }

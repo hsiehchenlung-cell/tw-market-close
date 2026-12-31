@@ -2,86 +2,86 @@
   "date": "1151230",
   "gainers": [
     {
-      "code": "1452",
-      "name": "宏益",
-      "close": 11.0,
-      "change": 1.0,
+      "code": "7861",
+      "name": "貝爾威勒",
+      "close": 484.0,
+      "change": 44.0,
       "changePct": 10.0,
-      "volume": 1471501
+      "volume": 899677
     },
     {
-      "code": "3014",
-      "name": "聯陽",
-      "close": 148.5,
-      "change": 13.5,
-      "changePct": 10.0,
-      "volume": 8394367
+      "code": "3311",
+      "name": "閎暉",
+      "close": 44.05,
+      "change": 4.0,
+      "changePct": 9.9875,
+      "volume": 4958600
     },
     {
-      "code": "2514",
-      "name": "龍邦",
-      "close": 10.35,
-      "change": 0.94,
-      "changePct": 9.9894,
-      "volume": 392201
+      "code": "3596",
+      "name": "智易",
+      "close": 226.0,
+      "change": 20.5,
+      "changePct": 9.9757,
+      "volume": 11155350
     },
     {
-      "code": "2911",
-      "name": "麗嬰房",
-      "close": 5.07,
-      "change": 0.46,
-      "changePct": 9.9783,
-      "volume": 280019
+      "code": "2345",
+      "name": "智邦",
+      "close": 1875.0,
+      "change": 170.0,
+      "changePct": 9.9707,
+      "volume": 5858243
     },
     {
-      "code": "6214",
-      "name": "精誠",
-      "close": 237.0,
-      "change": 21.5,
-      "changePct": 9.9768,
-      "volume": 4074959
+      "code": "1536",
+      "name": "和大",
+      "close": 51.3,
+      "change": 4.65,
+      "changePct": 9.9678,
+      "volume": 22212976
     }
   ],
   "losers": [
     {
-      "code": "6890",
-      "name": "來億-KY",
-      "close": 117.0,
-      "change": -13.0,
-      "changePct": -10.0,
-      "volume": 1225189
+      "code": "6205",
+      "name": "詮欣",
+      "close": 60.6,
+      "change": -6.4,
+      "changePct": -9.5522,
+      "volume": 1586117
     },
     {
-      "code": "3593",
-      "name": "力銘",
-      "close": 8.11,
-      "change": -0.69,
-      "changePct": -7.8409,
-      "volume": 18017
+      "code": "2243",
+      "name": "宏旭-KY",
+      "close": 24.6,
+      "change": -1.9,
+      "changePct": -7.1698,
+      "volume": 119789
     },
     {
-      "code": "2033",
-      "name": "佳大",
-      "close": 79.2,
-      "change": -6.7,
-      "changePct": -7.7998,
-      "volume": 5623636
+      "code": "2427",
+      "name": "三商電",
+      "close": 21.1,
+      "change": -1.55,
+      "changePct": -6.8433,
+      "volume": 5978106
     },
     {
-      "code": "2316",
-      "name": "楠梓電",
-      "close": 142.5,
-      "change": -11.5,
-      "changePct": -7.4675,
-      "volume": 5022948
+      "code": "3018",
+      "name": "隆銘綠能",
+      "close": 7.47,
+      "change": -0.52,
+      "changePct": -6.5081,
+      "volume": 38723
     },
     {
-      "code": "3023",
-      "name": "信邦",
-      "close": 300.5,
-      "change": -23.0,
-      "changePct": -7.1097,
-      "volume": 4050295
+      "code": "1303",
+      "name": "南亞",
+      "close": 181.5,
+      "change": -12.5,
+      "changePct": -6.4433,
+      "volume": 88191253
     }
   ]
 }
